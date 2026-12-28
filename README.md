@@ -1,17 +1,41 @@
 # InclusivAcceso
 
-Aplicación Android nativa en Kotlin para localizar lugares con información de acceso para sillas de ruedas.
+[Leer en español](README.es.md)
 
-## Ejecutar
-Abre la carpeta raíz en Android Studio con JDK 17 o superior y Android SDK 36. Sincroniza Gradle y ejecuta el módulo app en un dispositivo o emulador Android 8 o superior. Se requiere conexión a Internet para buscar y ubicación del dispositivo para localizar lugares cercanos. En Android 8 y 9 la búsqueda requiere una ubicación reciente disponible en el dispositivo.
+InclusivAcceso is a native Android app written in Kotlin that helps people find nearby places with wheelchair access information.
 
-## Uso
-Pulsa «Usar mi ubicación» y concede el permiso. La búsqueda consulta OpenStreetMap en un radio de 3 km. Puedes filtrar por acceso completo, buscar por nombre o tipo, guardar favoritos localmente y abrir indicaciones en una aplicación de mapas.
+## Features
 
-Los datos son colaborativos y pueden estar incompletos o desactualizados. Confirma las condiciones antes de desplazarte. La consulta envía las coordenadas al servicio público Overpass. Los favoritos se guardan en el dispositivo.
+- Search OpenStreetMap for places within 3 km of your location.
+- Filter for places with full access reported and search by name or category.
+- View reported accessibility, distance and available place details.
+- Save favorites on the device and open directions in a maps app.
+- Switch between English and Spanish using the **Language** button.
 
-## Compilación
-Con Gradle 9.6 y JDK compatible ejecuta gradle :app:assembleDebug. El APK se genera en app/build/outputs/apk/debug/. Para publicar, configura la firma de lanzamiento y realiza pruebas en dispositivos y con lectores de pantalla.
+## Getting started
 
-## APK de prueba
-El archivo "releases/InclusivAcceso-debug.apk" es una compilación de depuración para instalar en Android. No está preparado para publicación en Google Play.
+Open the project in Android Studio with a compatible JDK and Android SDK 36. Sync Gradle and run the `app` module on Android 8 or newer. Location permission and an internet connection are required for nearby searches.
+
+You can also build and test from the command line with the Gradle wrapper.
+
+```sh
+./gradlew :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
+```
+
+On Windows, use `gradlew.bat`. The debug APK is generated under `app/build/outputs/apk/debug/`.
+
+## Install the test APK
+
+Download [InclusivAcceso-debug.apk](releases/InclusivAcceso-debug.apk) to your Android device, open it and follow the installation prompts. Android may ask you to allow installation from the app that opened the file.
+
+This is a debug build for testing. A signed release build and device testing are needed for distribution.
+
+## Data and privacy
+
+Place information comes from OpenStreetMap contributors. The app sends your location coordinates to the public Overpass service when you search. Favorites are stored on the device. Community data may be incomplete or outdated, so confirm access conditions before visiting. Place names and descriptions are provided by contributors and are not automatically translated.
+
+## Project materials
+
+- [Test report](TEST_REPORT.md)
+- [Interface mockups](mockups/inclusivacceso.png)
+- [Spanish README](README.es.md)

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subtitle">Lugares accesibles cerca de ti</string>
+    <string name="explore">Explorar</string>
+    <string name="favorites">Favoritos</string>
+    <string name="location">Usar mi ubicación</string>
+    <string name="filter_full">Filtro: acceso completo</string>
+    <string name="filter_all">Filtro: todos los accesos</string>
+    <string name="search">Buscar por nombre o tipo</string>
+    <string name="saved">Guardados en este dispositivo</string>
+    <string name="location_prompt">Activa tu ubicación para buscar en un radio de 3 km.</string>
+    <string name="nearby">Resultados cercanos</string>
+    <string name="attribution">Datos © colaboradores de OpenStreetMap</string>
+    <string name="locating">Obteniendo ubicación…</string>
+    <string name="enable_location">Activa la ubicación del dispositivo.</string>
+    <string name="location_retry">No se pudo obtener la ubicación. Inténtalo de nuevo.</string>
+    <string name="location_failed">No se pudo obtener la ubicación.</string>
+    <string name="permission_denied">Sin permiso de ubicación no se pueden buscar lugares cercanos.</string>
+    <string name="searching">Buscando lugares accesibles…</string>
+    <string name="no_access_data">No se encontraron lugares con datos de acceso.</string>
+    <string name="results_count">%1$d lugares encontrados · 3 km</string>
+    <string name="network_error">No se pudo consultar el mapa. Revisa la conexión e inténtalo de nuevo.</string>
+    <string name="empty_favorites">No hay favoritos para mostrar.</string>
+    <string name="empty_results">No hay resultados para mostrar.</string>
+    <string name="details">Ver detalles</string>
+    <string name="confirm_access">Información colaborativa. Confirma las condiciones de acceso antes de desplazarte.</string>
+    <string name="directions">Indicaciones</string>
+    <string name="no_maps">No hay una aplicación de mapas disponible.</string>
+    <string name="remove_favorite">Quitar favorito</string>
+    <string name="save_favorite">Guardar favorito</string>
+    <string name="close">Cerrar</string>
+    <string name="language">Idioma</string>
+    <string name="language_title">Seleccionar idioma</string>
+    <string name="access_yes">Acceso indicado como completo</string>
+    <string name="access_limited">Acceso limitado</string>
+    <string name="access_no">Sin acceso indicado</string>
+    <string name="access_unknown">Accesibilidad desconocida</string>
+</resources>

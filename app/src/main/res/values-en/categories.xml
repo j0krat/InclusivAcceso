@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kind_hospital">Hospital</string>
+    <string name="kind_pharmacy">Pharmacy</string>
+    <string name="kind_cafe">Café</string>
+    <string name="kind_restaurant">Restaurant</string>
+    <string name="kind_supermarket">Supermarket</string>
+    <string name="kind_library">Library</string>
+    <string name="kind_toilets">Restrooms</string>
+    <string name="kind_park">Park</string>
+    <string name="kind_clinic">Clinic</string>
+    <string name="kind_doctors">Doctor’s office</string>
+    <string name="kind_bank">Bank</string>
+    <string name="kind_bus_stop">Bus stop</string>
+    <string name="kind_museum">Museum</string>
+    <string name="kind_theatre">Theatre</string>
+    <string name="kind_place">Place</string>
+</resources>

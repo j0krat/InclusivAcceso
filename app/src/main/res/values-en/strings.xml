@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="subtitle">Accessible places near you</string>
+    <string name="explore">Explore</string>
+    <string name="favorites">Favorites</string>
+    <string name="location">Use my location</string>
+    <string name="filter_full">Filter: full access</string>
+    <string name="filter_all">Filter: all access levels</string>
+    <string name="search">Search by name or type</string>
+    <string name="saved">Saved on this device</string>
+    <string name="location_prompt">Enable location to search within 3 km.</string>
+    <string name="nearby">Nearby results</string>
+    <string name="attribution">Data © OpenStreetMap contributors</string>
+    <string name="locating">Getting location…</string>
+    <string name="enable_location">Enable device location.</string>
+    <string name="location_retry">Could not get your location. Please try again.</string>
+    <string name="location_failed">Could not get your location.</string>
+    <string name="permission_denied">Location permission is required to find nearby places.</string>
+    <string name="searching">Searching for accessible places…</string>
+    <string name="no_access_data">No places with access information were found.</string>
+    <string name="results_count">%1$d places found · 3 km</string>
+    <string name="network_error">Could not load the map. Check your connection and try again.</string>
+    <string name="empty_favorites">No favorites to show.</string>
+    <string name="empty_results">No results to show.</string>
+    <string name="details">View details</string>
+    <string name="confirm_access">Community-sourced information. Confirm access conditions before visiting.</string>
+    <string name="directions">Directions</string>
+    <string name="no_maps">No maps application is available.</string>
+    <string name="remove_favorite">Remove favorite</string>
+    <string name="save_favorite">Save favorite</string>
+    <string name="close">Close</string>
+    <string name="language">Language</string>
+    <string name="language_title">Select language</string>
+    <string name="access_yes">Full access reported</string>
+    <string name="access_limited">Limited access</string>
+    <string name="access_no">No access reported</string>
+    <string name="access_unknown">Accessibility unknown</string>
+</resources>
